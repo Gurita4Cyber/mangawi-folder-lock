@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <AssemblyName>MangAwiFolderLock</AssemblyName>
+    <RootNamespace>MangAwiFolderLock</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>Mang Awi Folder Lock</Product>
+    <Company>by Mang Awi AI</Company>
+    <Description>Kunci folder dengan enkripsi AES-256 dan sembunyikan folder dari Explorer. by Mang Awi AI</Description>
+    <ApplicationIcon Condition="Exists('app.ico')">app.ico</ApplicationIcon>
+  </PropertyGroup>
+</Project>
